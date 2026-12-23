@@ -21,22 +21,25 @@ body {
 
 
 h1 {
-    color: #c9a0dc;
+    color: mediumpurple;
     font-size: 38px;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 h2 {
-    color: mediumpurple;
+    color: #c9a0dc;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 h3 {
-    color: #d6c9ff;
+    color: yellow;
 }
 
 p {
     margin-bottom: 15px;
+    color: yellow;
 }
 
 
@@ -52,17 +55,49 @@ nav {
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
+    color: yellow;
 }
 
 .logo {
     font-family: "Orbitron", sans-serif;
     font-size: 21px;
     font-weight: bold;
-    color: lavender;
+    color: yellow;
 }
 
 nav ul {
     list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    color: yellow;
 
 }
 
+nav a {
+    color: yellow;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: mediumpurple;
+    text-decoration: underline;
+}
+
+button:hover {
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    color: yellow;
+}
+
+ul li {
+    color: yellow;
+}
+
+button {
+    color: black;
+}
